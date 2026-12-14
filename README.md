@@ -7,9 +7,10 @@ Triage modules and the 8 Host Utilities; the other 21 modules are add-ons at $50
 for Premium modules. Buyers purchase directly or through a certified reseller, and
 companies and individuals can apply to become one.
 
-Alongside the software, `services.html` describes six service lines (cybersecurity
-consulting, threat intelligence, digital forensics and incident response, security and IT
-training, technology and business advisory, and deployment, integration and development).
+Alongside the software, `services.html` describes six service lines: cybersecurity
+consulting; threat intelligence (cyber, physical, and geopolitical); digital forensics;
+ransomware negotiation; penetration testing (black-box, gray-box, white-box, and physical);
+and deployment and custom tool development.
 Services are quoted per engagement, with no published rates. New products and services
 still in research or development are described on the "In Development" page until they
 go on sale.
@@ -179,5 +180,5 @@ those values; while hidden they are disabled, so their required fields don't blo
 
 Links preselect the contact form's topic with `contact.html?interest=<value>`, where the
 value is an `<option>` in `contact.html`. The service lines use `services` (general),
-`consulting`, `intelligence`, `forensics`, `training`, `advisory`, and `development`; add an
+`consulting`, `intelligence`, `forensics`, `negotiation`, `pentest`, and `development`; add an
 option there whenever a page links to a new value.
