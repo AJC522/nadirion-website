@@ -306,6 +306,9 @@ img { max-width: 100%; display: block; }
 }
 
 .primary-nav { display: flex; align-items: center; gap: 30px; }
+/* Seven destinations: tighten the spacing just above the menu breakpoint so
+   the row never wraps. */
+@media (max-width: 1100px) { .primary-nav { gap: 22px; } }
 .primary-nav a {
   position: relative;
   font-size: 0.88rem;
@@ -889,6 +892,23 @@ section.light .eyebrow .index { color: var(--black); border-right-color: var(--l
 }
 .sector h3 { font-size: 1.1rem; margin-bottom: 8px; }
 .sector p { margin-bottom: 0; font-size: 0.94rem; }
+
+/* A sector card that links somewhere (home: professional services). */
+a.sector-link { display: flex; flex-direction: column; }
+.sector-link p { margin-bottom: 22px; }
+.sector-index {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  color: var(--silver-700);
+  margin-bottom: 18px;
+}
+section.light .focus-link { color: var(--black); }
+.sector-link:hover .focus-link span { transform: translateX(4px); }
+
+/* Service lines (services.html) are linked to by id, so clear the header. */
+.service-grid .focus-card { scroll-margin-top: 110px; }
 
 /* ---------- Contact ---------- */
 .contact {

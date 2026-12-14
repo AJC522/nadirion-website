@@ -31,6 +31,7 @@ HEADER = """<a class="skip-link" href="#main">Skip to content</a>
       <nav class="primary-nav" id="primaryNav" aria-label="Primary">
         <a href="desktop.html">Nadirion Desktop</a>
         <a href="modules.html">Modules</a>
+        <a href="services.html">Services</a>
         <a href="pricing.html">Pricing</a>
         <a href="resellers.html">Resellers</a>
         <a href="in-development.html">In Development</a>
@@ -49,6 +50,7 @@ FOOTER = """<footer class="site-footer">
         <nav class="footer-nav" aria-label="Footer">
           <a href="desktop.html">Nadirion Desktop</a>
           <a href="modules.html">Modules</a>
+          <a href="services.html">Services</a>
           <a href="pricing.html">Pricing</a>
           <a href="resellers.html">Resellers</a>
           <a href="in-development.html">In Development</a>

@@ -1,21 +1,32 @@
 # Nadirion Company Website
 
-Static marketing site for Nadirion, built around selling **Nadirion Desktop** (formerly the
-Threat Operations Toolset) and its modules. Every license starts with Nadirion Desktop
-($150 per user per year), which includes the 4 Triage modules and the 8 Host Utilities;
-the other 21 modules are add-ons at $50, or $100 for Premium modules. Buyers purchase
-directly or through a certified reseller, and companies and individuals can apply to
-become one. Nadirion Desktop is the only thing the site
-sells; new products and services still in research or development are described on the
-"In Development" page until they go on sale.
+Static marketing site for Nadirion, built around **Nadirion Desktop** (formerly the
+Threat Operations Toolset) and its modules, and the company's **professional services**.
+Every license starts with Nadirion Desktop ($150 per user per year), which includes the 4
+Triage modules and the 8 Host Utilities; the other 21 modules are add-ons at $50, or $100
+for Premium modules. Buyers purchase directly or through a certified reseller, and
+companies and individuals can apply to become one.
+
+Alongside the software, `services.html` describes six service lines (cybersecurity
+consulting, threat intelligence, digital forensics and incident response, security and IT
+training, technology and business advisory, and deployment, integration and development).
+Services are quoted per engagement, with no published rates. New products and services
+still in research or development are described on the "In Development" page until they
+go on sale.
 
 ## Copy rules
 
 The site describes what the software does and where it falls short, and nothing more:
 
-- Company facts (founder, team, customers, experience, reseller and government status,
-  code signing, testing) appear only as stated by the owner. Anything not yet confirmed is a
-  visible `[VERIFY: ...]` placeholder; search the repo for `[VERIFY` before publishing.
+- Describe the company in general terms. Do not name individuals or describe the staff
+  (headcount, founders, backgrounds, or credentials), on the pages or in the structured
+  data. Describe services by their scope and deliverables, not by who performs them.
+- Other company facts (customers, reseller and government status, code signing, testing)
+  appear only as stated by the owner. Anything not yet confirmed is a visible
+  `[VERIFY: ...]` placeholder; search the repo for `[VERIFY` before publishing.
+- Write in a formal, professional register: no contractions, and refer to the company as
+  "Nadirion" rather than "we" or "us" where practical. Module documentation may address
+  the reader as "you".
 - Every module card ends with its main limitation (`Limit:`), and modules flag, score, or
   suggest rather than "detect" or "prove". AI Analysis scores are advisory; Malware Scan is
   a heuristic sweep, not antivirus.
@@ -73,11 +84,13 @@ The site describes what the software does and where it falls short, and nothing 
 ## Structure
 
 ```
-index.html                  home: product hero, how licensing works, module categories,
+index.html                  home: hero, how licensing works, module categories, services,
                             console, principles, resellers teaser, about
 desktop.html                Nadirion Desktop: what every license includes, console, install
 modules.html                module catalog: search, category filter, "add to license",
                             prices, limitations, free-tool comparison
+services.html               professional services: six service lines, engagement stages,
+                            engagement models, standards, software and services together
 pricing.html                licensing model, price list, ways to buy,
                             buying steps, FAQ
 resellers.html              reseller program: status, tracks, application form, verify
@@ -98,11 +111,12 @@ Every page lives at the repo root, so all internal links are flat filenames.
 ### Page furniture
 
 The header and footer are duplicated in each file, since the site has no build step. Edit
-`HEADER` or `FOOTER` in `tools/sync-furniture.py` and run it to update all seven pages,
+`HEADER` or `FOOTER` in `tools/sync-furniture.py` and run it to update all eight pages,
 then run `tools/sync-heads.py` if a page's title or description changed. The header links
-the four product pages, In Development, and a Request a Quote button; the current page is
-marked with `aria-current="page"`. The footer is deliberately short: one row with the logo
-and the same six destinations, and one row with the copyright and contact email.
+Nadirion Desktop, Modules, Services, Pricing, Resellers, In Development, and a Request a
+Quote button; the current page is marked with `aria-current="page"`. The footer is
+deliberately short: one row with the logo and the same seven destinations, and one row
+with the copyright and contact email.
 
 ## Selling: modules, prices, and quotes
 
@@ -162,3 +176,8 @@ The contact and reseller forms (`form.js-send`) send in one of two ways:
 
 Rows marked `data-show-when="field:value|value"` appear only while that field has one of
 those values; while hidden they are disabled, so their required fields don't block sending.
+
+Links preselect the contact form's topic with `contact.html?interest=<value>`, where the
+value is an `<option>` in `contact.html`. The service lines use `services` (general),
+`consulting`, `intelligence`, `forensics`, `training`, `advisory`, and `development`; add an
+option there whenever a page links to a new value.
