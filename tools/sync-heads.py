@@ -35,7 +35,6 @@ ORG = {
     "url": ORIGIN,
     "logo": ORIGIN + "assets/img/icon-512.png",
     "email": "contact@nadirion.us",
-    "founder": {"@type": "Person", "name": "Andrew Cole"},
 }
 
 
@@ -68,6 +67,44 @@ def crumbs(body, name):
     }
 
 
+def plain(fragment):
+    """Visible text of an HTML fragment, on one line."""
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", fragment))).strip()
+
+
+def services(body, name):
+    """One schema.org Service per service card on the services page."""
+    out = []
+    for m in re.finditer(
+        r'<article class="focus-card" id="([^"]+)">.*?<h3>(.*?)</h3>\s*<p>(.*?)</p>', body, re.S
+    ):
+        out.append({
+            "@type": "Service",
+            "name": plain(m.group(2)),
+            "serviceType": plain(m.group(2)),
+            "description": plain(m.group(3)),
+            "url": page_url(name) + "#" + m.group(1),
+            "provider": {"@id": ORIGIN + "#organization"},
+        })
+    return out
+
+
+def faq(body):
+    """A schema.org FAQPage built from the page's visible questions, if it has any."""
+    m = re.search(r'<div class="faq">(.*?)</div>', body, re.S)
+    if not m:
+        return None
+    items = [
+        {
+            "@type": "Question",
+            "name": plain(q),
+            "acceptedAnswer": {"@type": "Answer", "text": plain(a)},
+        }
+        for q, a in re.findall(r"<summary>(.*?)</summary>\s*<p>(.*?)</p>", m.group(1), re.S)
+    ]
+    return {"@type": "FAQPage", "mainEntity": items} if items else None
+
+
 def structured_data(name, body, title, description):
     graph = [ORG]
     if name == "index.html":
@@ -89,6 +126,11 @@ def structured_data(name, body, title, description):
             "url": page_url(name),
             "publisher": {"@id": ORIGIN + "#organization"},
         })
+    if name == "services.html":
+        graph.extend(services(body, name))
+    qa = faq(body)
+    if qa:
+        graph.append(qa)
     bc = crumbs(body, name)
     if bc:
         graph.append(bc)

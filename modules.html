@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; require-trusted-types-for 'script'; trusted-types 'none'; upgrade-insecure-requests" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Module Catalog: 33 Add-ons for Nadirion Desktop</title>
-  <meta name="description" content="All 33 Nadirion Desktop modules, with what each one does, its main limitation, and its price: 12 included with the Desktop, 21 add-ons at $50 or $100 per user per year." />
+  <title>Module Catalog: 33 Modules for Nadirion Desktop</title>
+  <meta name="description" content="All 33 Nadirion Desktop modules, with what each one does, its principal limitation, and its price: 12 included with the Desktop, 21 add-ons at $50 or $100 per user per year." />
   <link rel="canonical" href="https://nadirion.us/modules.html" />
   <meta name="theme-color" content="#050506" />
   <meta name="color-scheme" content="dark" />
@@ -14,8 +14,8 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Nadirion" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:title" content="Module Catalog: 33 Add-ons for Nadirion Desktop" />
-  <meta property="og:description" content="All 33 Nadirion Desktop modules, with what each one does, its main limitation, and its price: 12 included with the Desktop, 21 add-ons at $50 or $100 per user per year." />
+  <meta property="og:title" content="Module Catalog: 33 Modules for Nadirion Desktop" />
+  <meta property="og:description" content="All 33 Nadirion Desktop modules, with what each one does, its principal limitation, and its price: 12 included with the Desktop, 21 add-ons at $50 or $100 per user per year." />
   <meta property="og:url" content="https://nadirion.us/modules.html" />
   <meta property="og:image" content="https://nadirion.us/assets/img/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -43,11 +43,7 @@
           "name": "Nadirion",
           "url": "https://nadirion.us/",
           "logo": "https://nadirion.us/assets/img/icon-512.png",
-          "email": "contact@nadirion.us",
-          "founder": {
-            "@type": "Person",
-            "name": "Andrew Cole"
-          }
+          "email": "contact@nadirion.us"
         },
         {
           "@type": "BreadcrumbList",
@@ -86,6 +82,7 @@
       <nav class="primary-nav" id="primaryNav" aria-label="Primary">
         <a href="desktop.html">Nadirion Desktop</a>
         <a href="modules.html" aria-current="page">Modules</a>
+        <a href="services.html">Services</a>
         <a href="pricing.html">Pricing</a>
         <a href="resellers.html">Resellers</a>
         <a href="in-development.html">In Development</a>
@@ -107,15 +104,15 @@
             </ol>
           </nav>
           <p class="eyebrow"><span class="index">&rarr;</span> Module Catalog</p>
-          <h1 id="pageTitle">33 modules. <span class="metal">Add the ones you need.</span></h1>
+          <h1 id="pageTitle">33 modules. <span class="metal">License only what the work requires.</span></h1>
           <p class="page-lede">
             Every module below runs inside <a href="desktop.html">Nadirion Desktop</a>, which is
             $150 per user per year and includes the four Triage modules and the eight Host
-            Utilities. The other 21 are add-ons at $50 per user per year, or $100 for Premium
-            modules. Each card says what the module does, its main limitation, and its price.
-            Add modules to a license to see a running total, then send it to us. Free tools
-            cover some of the same ground, and the <a href="#free-tools">comparison below</a>
-            names them.
+            Utilities. The remaining 21 are add-ons at $50 per user per year, or $100 for
+            Premium modules. Each entry states what the module does, its principal limitation,
+            and its price. Add modules to a license to see a running total, then submit it for
+            a quote. Free tools address some of the same tasks, and the
+            <a href="#free-tools">comparison below</a> identifies them.
           </p>
           <div class="hero-actions">
             <a href="#catalog" class="btn btn-primary">Browse the Catalog</a>
@@ -171,7 +168,7 @@
             </div>
             <div>
               <h2>Intelligence</h2>
-              <p>Extract indicators from reports, look them up in services you hold keys for, keep them in a shared repository, and follow public advisories.</p>
+              <p>Extract indicators from reporting, enrich them through services for which you hold API keys, maintain them in a shared repository, and monitor public advisories.</p>
             </div>
             <span class="cat-count">3 modules</span>
           </div>
@@ -187,7 +184,7 @@
                 <li>Extracts IP addresses, domains, URLs, email addresses, hashes, CVEs, and filenames, and re-fangs defanged indicators</li>
                 <li>Runs VirusTotal, AbuseIPDB, and Hybrid Analysis lookups in parallel</li>
                 <li>Exports the normalized set as JSON, CSV, or STIX 2.1</li>
-                <li><strong>Limit:</strong> Extraction is pattern-based, so review the results for false matches before sharing them. Lookups are limited by your API plans' quotas.</li>
+                <li><strong>Limit:</strong> Extraction is pattern-based, so review the results for false matches before sharing them. Lookups are limited by your API plans&rsquo; quotas.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -251,7 +248,7 @@
             </div>
             <div>
               <h2>Forensics</h2>
-              <p>Read-only review of files, email, processes, browsers, persistence, execution history, and event logs. Every score lists the rules behind it. Most of these modules are Windows-first.</p>
+              <p>Read-only review of files, email, processes, browsers, persistence, execution history, and event logs. Every score lists the rules behind it. Most of these modules are Windows-focused.</p>
             </div>
             <span class="cat-count">11 modules</span>
           </div>
@@ -264,10 +261,10 @@
               <h3>File Analysis</h3>
               <p>Static checks on a suspicious file before anyone opens it.</p>
               <ul class="focus-points">
-                <li>Hashes, entropy, and checks for a MIME type that doesn't match the file extension</li>
+                <li>Hashes, entropy, and checks for a MIME type that does not match the file extension</li>
                 <li>Filename anomalies, embedded string signals, and VirusTotal and Hybrid Analysis lookups by hash (the file itself is never uploaded)</li>
                 <li>Suggests whether the file looks benign or needs escalation, with the checks behind that suggestion</li>
-                <li><strong>Limit:</strong> Nothing is executed, so packed or new malware can look benign. A hash with no lookup results tells you nothing either way.</li>
+                <li><strong>Limit:</strong> Nothing is executed, so packed or new malware can look benign. A hash with no lookup results is not evidence either way.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -310,7 +307,7 @@
               <p>Scores running processes and shows the rules behind each score.</p>
               <ul class="focus-points">
                 <li>Hash and signature status for each process binary</li>
-                <li>Each process's listening and established network connections</li>
+                <li>Each process&rsquo;s listening and established network connections</li>
                 <li>Baseline comparison and exportable reports for handoff</li>
                 <li><strong>Limit:</strong> A live snapshot that is most complete on Windows. It sees only what is running when you look, and malware that injects into or imitates a signed process can score low.</li>
               </ul>
@@ -465,7 +462,7 @@
               <ul class="focus-points">
                 <li>Provenance (such as C2PA Content Credentials), artifact, and heuristic evidence tiers; the strongest tier present caps the score</li>
                 <li>Scores based on style alone stop at 70/100; a higher score needs evidence that names a generator</li>
-                <li>Scores &ldquo;created&rdquo; and &ldquo;edited&rdquo; separately, so a retouched camera photo isn't labeled synthetic</li>
+                <li>Scores &ldquo;created&rdquo; and &ldquo;edited&rdquo; separately, so a retouched camera photo is not labeled synthetic</li>
                 <li><strong>Limit:</strong> Detecting AI-generated content is unreliable across the industry, for this module and every other tool. Expect false positives and false negatives, especially for text, code, and re-encoded media. Provenance metadata is easily stripped, so its absence means nothing. Treat every score as advisory evidence, never as a determination.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
@@ -484,7 +481,7 @@
                 <span class="mod-price" data-price-for="network_connections" hidden></span>
               </div>
               <h3>Network Connection Forensics</h3>
-              <p>A point-in-time record of this host's connections, listening ports, and network neighbors.</p>
+              <p>A point-in-time record of this host&rsquo;s connections, listening ports, and network neighbors.</p>
               <ul class="focus-points">
                 <li>Live inbound and outbound connections</li>
                 <li>Firewall rules and listening-port exposure</li>
@@ -510,7 +507,7 @@
             </div>
             <div>
               <h2>Triage</h2>
-              <p>Work on a suspect host: sweep it for indicators of compromise, cut it off from the network, collect from it with a USB kit, or write boot media for it. All four are included with Nadirion Desktop.</p>
+              <p>Act on a suspect host: sweep it for indicators of compromise, isolate it from the network, collect evidence with a USB kit, or prepare boot media for it. All four are included with Nadirion Desktop.</p>
             </div>
             <span class="cat-count">4 modules &middot; included</span>
           </div>
@@ -541,12 +538,12 @@
                 <span class="mod-price" data-price-for="secure_host" hidden></span>
               </div>
               <h3>Secure Host</h3>
-              <p>Cuts a host off from the network with a block-by-default firewall policy, then restores the previous configuration when you're done.</p>
+              <p>Cuts a host off from the network with a block-by-default firewall policy, then restores the previous configuration when the work is complete.</p>
               <ul class="focus-points">
                 <li>Blocks inbound and outbound traffic by default, allowing loopback and an optional address such as your jump host</li>
                 <li>Snapshots the firewall configuration before changing it; Restore puts that snapshot back</li>
                 <li>Exact restore on Windows and Linux; best-effort on macOS</li>
-                <li><strong>Limit:</strong> It relies on the host's own firewall, so anything running with administrator rights on the host can undo it. On Linux the policy covers IPv4 only. Needs administrator rights.</li>
+                <li><strong>Limit:</strong> It relies on the host&rsquo;s own firewall, so anything running with administrator rights on the host can undo it. On Linux the policy covers IPv4 only. Needs administrator rights.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -677,7 +674,7 @@
             </div>
             <div>
               <h2>Identity</h2>
-              <p>Keep records of your research personas, and build open-source search queries about a person of interest.</p>
+              <p>Maintain records of research personas, and build open-source search queries about a person of interest.</p>
             </div>
             <span class="cat-count">2 modules</span>
           </div>
@@ -750,7 +747,7 @@
               <ul class="focus-points">
                 <li>Repeated reachability checks for the hosts you list</li>
                 <li>Latency tracking with status history</li>
-                <li>Runs from the analyst's own workstation</li>
+                <li>Runs from the analyst&rsquo;s own workstation</li>
                 <li><strong>Limit:</strong> Checks run from your workstation, so they reflect your network path and stop when the workstation does. Not a replacement for a monitoring service.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
@@ -788,11 +785,11 @@
                 <span class="mod-price" data-price-for="net_mapper" hidden></span>
               </div>
               <h3>Network Mapper</h3>
-              <p>Lists hosts on the local network and flags those that don't match the segments you declare.</p>
+              <p>Lists hosts on the local network and flags those that do not match the segments you declare.</p>
               <ul class="focus-points">
                 <li>Neighbor-table discovery plus an optional bounded ping sweep</li>
                 <li>Classifies hosts against the network segments you declare</li>
-                <li>Flags loops, bridging, shadow subnets, and device vendors that don't belong on a segment</li>
+                <li>Flags loops, bridging, shadow subnets, and device vendors that do not belong on a segment</li>
                 <li><strong>Limit:</strong> Local segments only, and only hosts that answer or appear in the neighbor table. Vendor names come from MAC address prefixes, which randomized or spoofed addresses defeat.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
@@ -813,7 +810,7 @@
             </div>
             <div>
               <h2>Host Utilities</h2>
-              <p>Inventory and maintenance for the machine you are working on. Anything that changes the host asks for confirmation first. All eight are included with Nadirion Desktop.</p>
+              <p>Inventory and maintenance for the local workstation. Any change to the host requires confirmation first. All eight are included with Nadirion Desktop.</p>
             </div>
             <span class="cat-count">8 modules &middot; included</span>
           </div>
@@ -824,12 +821,12 @@
                 <span class="mod-price" data-price-for="driver_manager" hidden></span>
               </div>
               <h3>Driver Update Manager</h3>
-              <p>Lists drivers and applies updates through the operating system's own update mechanism.</p>
+              <p>Lists drivers and applies updates through the operating system&rsquo;s own update mechanism.</p>
               <ul class="focus-points">
                 <li>Windows drivers, Linux kernel modules, and macOS kernel extensions</li>
                 <li>Version for each, plus signature status on Windows and Linux</li>
                 <li>No bundled vendor database; updates come from the operating system</li>
-                <li><strong>Limit:</strong> It can only offer updates the operating system's update channel provides, so vendor-only drivers and firmware won't appear.</li>
+                <li><strong>Limit:</strong> It can only offer updates the operating system&rsquo;s update channel provides, so vendor-only drivers and firmware will not appear.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -843,7 +840,7 @@
                 <span class="mod-price" data-price-for="file_organizer" hidden></span>
               </div>
               <h3>File Organizer</h3>
-              <p>Groups a folder's files and subfolders by naming convention or file type.</p>
+              <p>Groups a folder&rsquo;s files and subfolders by naming convention or file type.</p>
               <ul class="focus-points">
                 <li>Sort by type, by name pattern, or both</li>
                 <li>Preview the result before any files are moved</li>
@@ -886,7 +883,7 @@
                 <li>Capture host state before and after triage</li>
                 <li>Records values without flagging or scoring anything</li>
                 <li>Run it again afterward to compare the two</li>
-                <li><strong>Limit:</strong> It records; comparing two snapshots is up to you.</li>
+                <li><strong>Limit:</strong> It records system state only; comparing two snapshots is left to the analyst.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -924,7 +921,7 @@
                 <li>Groups by size first, then hashes only same-size files</li>
                 <li>Keep the first, oldest, or newest copy of each group</li>
                 <li>The last remaining copy can never be deleted</li>
-                <li><strong>Limit:</strong> Matches identical content only; near-duplicates such as resized images or re-saved documents aren't found.</li>
+                <li><strong>Limit:</strong> Matches identical content only; near-duplicates such as resized images or re-saved documents are not found.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -938,9 +935,9 @@
                 <span class="mod-price" data-price-for="software_inventory" hidden></span>
               </div>
               <h3>Software Inventory &amp; Patch Checker</h3>
-              <p>Lists installed software and updates it through the host's package manager.</p>
+              <p>Lists installed software and updates it through the host&rsquo;s package manager.</p>
               <ul class="focus-points">
-                <li>Reads each platform's own package database</li>
+                <li>Reads each platform&rsquo;s own package database</li>
                 <li>Flags versions with an update available</li>
                 <li>Updates through winget, apt, dnf, yum, or Homebrew</li>
                 <li><strong>Limit:</strong> It sees only software the package database knows about, so portable and manually installed programs may be missing or show no update status.</li>
@@ -974,7 +971,7 @@
 
         <p class="catalog-empty" id="catalogEmpty" hidden>
           No module matches that search. Try a broader term, or
-          <a href="contact.html?interest=modules">tell us about your work</a> and we'll recommend a set.
+          <a href="contact.html?interest=modules">describe your requirements</a> and Nadirion will recommend a set.
         </p>
 
         <div class="cat-group" id="in-development" data-category="preview">
@@ -984,7 +981,7 @@
             </div>
             <div>
               <h2>In Development</h2>
-              <p>Modules still being built and not sold yet. Both will be Premium modules ($100 per user per year) when released. Ask, and we'll let you know when they ship, or see <a href="in-development.html">everything in development</a>.</p>
+              <p>Modules under construction and not yet offered for sale. Both will be Premium modules ($100 per user per year) when released. Register interest to be notified on release, or see <a href="in-development.html">everything in development</a>.</p>
             </div>
             <span class="cat-count">2 modules</span>
           </div>
@@ -997,7 +994,7 @@
               <p>Plot geolocated threat activity across an interactive world map.</p>
               <ul class="mod-tags" aria-label="Details">
                 <li>In development</li>
-                <li>Not yet sold</li>
+                <li>Not yet available</li>
                 <li>Premium when released</li>
               </ul>
               <a class="focus-link" href="contact.html?interest=research">Ask to hear when it ships <span aria-hidden="true">&rarr;</span></a>
@@ -1010,7 +1007,7 @@
               <p>Track analyst cases from intake through triage to closure, with an optional shared team queue.</p>
               <ul class="mod-tags" aria-label="Details">
                 <li>In development</li>
-                <li>Not yet sold</li>
+                <li>Not yet available</li>
                 <li>Premium when released</li>
               </ul>
               <a class="focus-link" href="contact.html?interest=research">Ask to hear when it ships <span aria-hidden="true">&rarr;</span></a>
@@ -1028,10 +1025,11 @@
             <h2 id="freeToolsTitle">Where free tools <span class="metal">cover similar ground</span></h2>
           </div>
           <p class="section-lede">
-            Many of these jobs can be done with free, well-regarded tools, and for some work they
-            are the better choice. What Nadirion adds is one interface and command console for
-            all of it, scores that list the rules behind them, offline operation, and host
-            changes that ask first and can be undone. Here is the overlap, module by module.
+            Many of these tasks can be performed with free, well-regarded tools, and for some
+            work those tools are the better choice. Nadirion Desktop adds one interface and
+            command console for all of them, scores that list the rules behind them, offline
+            operation, and host changes that require confirmation and can be undone. The
+            overlap is set out below, module by module.
           </p>
         </div>
         <div class="table-scroll">
@@ -1040,17 +1038,17 @@
               <tr><th scope="col">Nadirion module</th><th scope="col">Free tools with similar coverage</th><th scope="col">What Nadirion adds, and where the free tool goes further</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>Intelligence Processor</strong></td><td>CyberChef's extraction operations; the VirusTotal and AbuseIPDB websites</td><td>Extraction, lookups, and STIX export in one pass, with results sent straight to IOC Vault.</td></tr>
+              <tr><td><strong>Intelligence Processor</strong></td><td>CyberChef&rsquo;s extraction operations; the VirusTotal and AbuseIPDB websites</td><td>Extraction, lookups, and STIX export in one pass, with results sent straight to IOC Vault.</td></tr>
               <tr><td><strong>IOC Vault</strong></td><td>MISP, OpenCTI</td><td>No server to run: one AES-256-GCM-encrypted file on a share. MISP and OpenCTI do far more, including sharing between organizations.</td></tr>
               <tr><td><strong>Intelligence Feed</strong></td><td>Any RSS reader; CISA and vendor advisory pages read directly</td><td>Watchlist matching and CVE extraction in the same app as your other tools.</td></tr>
               <tr><td><strong>File Analysis</strong></td><td>Detect It Easy, ExifTool, VirusTotal hash search</td><td>The checks combined, with the reasoning shown, and nothing uploaded.</td></tr>
               <tr><td><strong>Email Analysis</strong></td><td>Message-header analyzers such as Google Admin Toolbox Messageheader</td><td>Authentication, routing, and lookalike checks together, each mapped to MITRE ATT&amp;CK, without rendering the message.</td></tr>
               <tr><td><strong>Process, Service, Scheduled Task, and Registry &amp; Persistence Analysis; Startup Manager</strong></td><td>Sysinternals Autoruns and Process Explorer (Windows); RegRipper</td><td>One scoring approach across platforms, with a reason for each flag. Autoruns covers more Windows autostart locations.</td></tr>
-              <tr><td><strong>Execution Evidence and Event Log &amp; Logon Analysis</strong></td><td>Eric Zimmerman's tools (PECmd, AmcacheParser, EvtxECmd), Hayabusa, Chainsaw</td><td>Merged, scored timelines in the same interface. The free tools cover more artifacts, and Hayabusa and Chainsaw apply large Sigma rule sets.</td></tr>
+              <tr><td><strong>Execution Evidence and Event Log &amp; Logon Analysis</strong></td><td>Eric Zimmerman&rsquo;s tools (PECmd, AmcacheParser, EvtxECmd), Hayabusa, Chainsaw</td><td>Merged, scored timelines in the same interface. The free tools cover more artifacts, and Hayabusa and Chainsaw apply large Sigma rule sets.</td></tr>
               <tr><td><strong>Browser Analysis</strong></td><td>Hindsight, NirSoft BrowsingHistoryView</td><td>Risk flags across Chromium and Firefox browsers, including Volume Shadow Copy history on Windows.</td></tr>
               <tr><td><strong>Network Connection Forensics</strong></td><td>netstat or ss; Sysinternals TCPView</td><td>Connections, listening ports, ARP, and the DNS cache in one exportable snapshot.</td></tr>
               <tr><td><strong>Malware Scan</strong></td><td>Autoruns with its VirusTotal check, Hayabusa or Chainsaw for logs, and the antivirus built into Windows (Microsoft Defender)</td><td>One sweep that correlates those sources, with remediation that can be undone. It does not replace antivirus or EDR.</td></tr>
-              <tr><td><strong>Secure Host</strong></td><td>The operating system's own firewall commands (netsh, nftables, pf); EDR network containment, if you have it</td><td>A snapshot first and a one-step restore. EDR containment is harder for an attacker on the host to undo.</td></tr>
+              <tr><td><strong>Secure Host</strong></td><td>The operating system&rsquo;s own firewall commands (netsh, nftables, pf); EDR network containment, where deployed</td><td>A snapshot first and a one-step restore. EDR containment is harder for an attacker on the host to undo.</td></tr>
               <tr><td><strong>Triage Kit USB</strong></td><td>Velociraptor offline collector, CyLR</td><td>Built from the same app, with a SHA-256 manifest and a verify step. Velociraptor collects far more and scales to many hosts.</td></tr>
               <tr><td><strong>USB ISO Burner</strong></td><td>Rufus, balenaEtcher, dd</td><td>A checksum check before writing and a read-back afterward, from the same app.</td></tr>
               <tr><td><strong>Decoder</strong></td><td>CyberChef</td><td>The same app and console as your other modules; auto-peel reports each layer it removed. CyberChef has far more operations.</td></tr>
@@ -1058,20 +1056,20 @@
               <tr><td><strong>AI Analysis</strong></td><td>c2patool and the Content Credentials Verify site, for provenance</td><td>Artifact and heuristic tiers on top of provenance. Those extra tiers are less reliable than provenance, and the score says which tier it rests on.</td></tr>
               <tr><td><strong>Persona Manager; Identity Lookup</strong></td><td>A password manager or spreadsheet; search engines used directly; Sherlock or WhatsMyName for usernames</td><td>Persona records and query building in one place. Sherlock and WhatsMyName check a username directly against hundreds of sites.</td></tr>
               <tr><td><strong>Uptime Monitor, Route Mapper, Network Mapper</strong></td><td>Uptime Kuma, mtr or WinMTR, Nmap, arp-scan</td><td>Segment-aware flags in a shared console. Nmap and Uptime Kuma do much more.</td></tr>
-              <tr><td><strong>Host Utilities</strong></td><td>WinDirStat or ncdu, dupeGuru, winget, apt, or Homebrew used directly, ffmpeg, and the operating system's own driver updates</td><td>Confirm-before-change in the same app. Otherwise these overlap heavily with free tools.</td></tr>
+              <tr><td><strong>Host Utilities</strong></td><td>WinDirStat or ncdu, dupeGuru, winget, apt, or Homebrew used directly, ffmpeg, and the operating system&rsquo;s own driver updates</td><td>Confirm-before-change in the same app. Otherwise these overlap heavily with free tools.</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="fine-print">Listed for comparison only; Nadirion is not affiliated with these projects. Check each tool's license before using it commercially.</p>
+        <p class="fine-print">Listed for comparison only; Nadirion is not affiliated with these projects. Check each tool&rsquo;s license before using it commercially.</p>
       </div>
     </section>
 
     <section class="cta-band" aria-labelledby="ctaTitle">
       <div class="wrap cta-inner">
         <div>
-          <p class="eyebrow"><span class="index">&rarr;</span> Not Sure Yet?</p>
-          <h2 id="ctaTitle">Tell us about your work. We'll recommend the modules.</h2>
-          <p>Describe what you investigate or maintain, and we'll suggest the modules that fit, including where a free tool may already cover the need.</p>
+          <p class="eyebrow"><span class="index">&rarr;</span> Need Guidance?</p>
+          <h2 id="ctaTitle">Request a module recommendation.</h2>
+          <p>Describe the systems you investigate or maintain, and Nadirion will recommend the modules that fit, including where a free tool may already meet the need. Deployment, integration, and custom tool development are available through <a href="services.html">professional services</a>.</p>
         </div>
         <div class="cta-actions">
           <a href="contact.html?interest=modules" class="btn btn-primary">Ask for a Recommendation</a>
@@ -1097,6 +1095,7 @@
         <nav class="footer-nav" aria-label="Footer">
           <a href="desktop.html">Nadirion Desktop</a>
           <a href="modules.html">Modules</a>
+          <a href="services.html">Services</a>
           <a href="pricing.html">Pricing</a>
           <a href="resellers.html">Resellers</a>
           <a href="in-development.html">In Development</a>

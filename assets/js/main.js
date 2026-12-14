@@ -3160,8 +3160,8 @@
       if (!endpoint) {
         window.location.href = mailto;
         say(
-          "Your email app should now open with this message ready to send. " +
-            "If nothing opened, write to " + to + " and we'll take it from there.",
+          "Your email application should now open with this message ready to send. " +
+            "If it did not open, please write to " + to + " directly.",
           true
         );
         return;
@@ -3191,7 +3191,7 @@
           renderQuote();
         })
         .catch(function () {
-          say("That didn't go through. Please try again, or email " + to + " directly.", false);
+          say("The message could not be sent. Please try again, or email " + to + " directly.", false);
         })
         .then(function () {
           if (!button) return;
