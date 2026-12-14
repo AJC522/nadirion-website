@@ -184,7 +184,7 @@
                 <li>Extracts IP addresses, domains, URLs, email addresses, hashes, CVEs, and filenames, and re-fangs defanged indicators</li>
                 <li>Runs VirusTotal, AbuseIPDB, and Hybrid Analysis lookups in parallel</li>
                 <li>Exports the normalized set as JSON, CSV, or STIX 2.1</li>
-                <li><strong>Limit:</strong> Extraction is pattern-based, so review the results for false matches before sharing them. Lookups are limited by your API plans' quotas.</li>
+                <li><strong>Limit:</strong> Extraction is pattern-based, so review the results for false matches before sharing them. Lookups are limited by your API plans&rsquo; quotas.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -307,7 +307,7 @@
               <p>Scores running processes and shows the rules behind each score.</p>
               <ul class="focus-points">
                 <li>Hash and signature status for each process binary</li>
-                <li>Each process's listening and established network connections</li>
+                <li>Each process&rsquo;s listening and established network connections</li>
                 <li>Baseline comparison and exportable reports for handoff</li>
                 <li><strong>Limit:</strong> A live snapshot that is most complete on Windows. It sees only what is running when you look, and malware that injects into or imitates a signed process can score low.</li>
               </ul>
@@ -481,7 +481,7 @@
                 <span class="mod-price" data-price-for="network_connections" hidden></span>
               </div>
               <h3>Network Connection Forensics</h3>
-              <p>A point-in-time record of this host's connections, listening ports, and network neighbors.</p>
+              <p>A point-in-time record of this host&rsquo;s connections, listening ports, and network neighbors.</p>
               <ul class="focus-points">
                 <li>Live inbound and outbound connections</li>
                 <li>Firewall rules and listening-port exposure</li>
@@ -543,7 +543,7 @@
                 <li>Blocks inbound and outbound traffic by default, allowing loopback and an optional address such as your jump host</li>
                 <li>Snapshots the firewall configuration before changing it; Restore puts that snapshot back</li>
                 <li>Exact restore on Windows and Linux; best-effort on macOS</li>
-                <li><strong>Limit:</strong> It relies on the host's own firewall, so anything running with administrator rights on the host can undo it. On Linux the policy covers IPv4 only. Needs administrator rights.</li>
+                <li><strong>Limit:</strong> It relies on the host&rsquo;s own firewall, so anything running with administrator rights on the host can undo it. On Linux the policy covers IPv4 only. Needs administrator rights.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -747,7 +747,7 @@
               <ul class="focus-points">
                 <li>Repeated reachability checks for the hosts you list</li>
                 <li>Latency tracking with status history</li>
-                <li>Runs from the analyst's own workstation</li>
+                <li>Runs from the analyst&rsquo;s own workstation</li>
                 <li><strong>Limit:</strong> Checks run from your workstation, so they reflect your network path and stop when the workstation does. Not a replacement for a monitoring service.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
@@ -821,12 +821,12 @@
                 <span class="mod-price" data-price-for="driver_manager" hidden></span>
               </div>
               <h3>Driver Update Manager</h3>
-              <p>Lists drivers and applies updates through the operating system's own update mechanism.</p>
+              <p>Lists drivers and applies updates through the operating system&rsquo;s own update mechanism.</p>
               <ul class="focus-points">
                 <li>Windows drivers, Linux kernel modules, and macOS kernel extensions</li>
                 <li>Version for each, plus signature status on Windows and Linux</li>
                 <li>No bundled vendor database; updates come from the operating system</li>
-                <li><strong>Limit:</strong> It can only offer updates the operating system's update channel provides, so vendor-only drivers and firmware will not appear.</li>
+                <li><strong>Limit:</strong> It can only offer updates the operating system&rsquo;s update channel provides, so vendor-only drivers and firmware will not appear.</li>
               </ul>
               <ul class="mod-tags" aria-label="Details">
                 <li>GUI + console</li>
@@ -840,7 +840,7 @@
                 <span class="mod-price" data-price-for="file_organizer" hidden></span>
               </div>
               <h3>File Organizer</h3>
-              <p>Groups a folder's files and subfolders by naming convention or file type.</p>
+              <p>Groups a folder&rsquo;s files and subfolders by naming convention or file type.</p>
               <ul class="focus-points">
                 <li>Sort by type, by name pattern, or both</li>
                 <li>Preview the result before any files are moved</li>
@@ -935,9 +935,9 @@
                 <span class="mod-price" data-price-for="software_inventory" hidden></span>
               </div>
               <h3>Software Inventory &amp; Patch Checker</h3>
-              <p>Lists installed software and updates it through the host's package manager.</p>
+              <p>Lists installed software and updates it through the host&rsquo;s package manager.</p>
               <ul class="focus-points">
-                <li>Reads each platform's own package database</li>
+                <li>Reads each platform&rsquo;s own package database</li>
                 <li>Flags versions with an update available</li>
                 <li>Updates through winget, apt, dnf, yum, or Homebrew</li>
                 <li><strong>Limit:</strong> It sees only software the package database knows about, so portable and manually installed programs may be missing or show no update status.</li>
@@ -994,7 +994,7 @@
               <p>Plot geolocated threat activity across an interactive world map.</p>
               <ul class="mod-tags" aria-label="Details">
                 <li>In development</li>
-                <li>Not yet sold</li>
+                <li>Not yet available</li>
                 <li>Premium when released</li>
               </ul>
               <a class="focus-link" href="contact.html?interest=research">Ask to hear when it ships <span aria-hidden="true">&rarr;</span></a>
@@ -1007,7 +1007,7 @@
               <p>Track analyst cases from intake through triage to closure, with an optional shared team queue.</p>
               <ul class="mod-tags" aria-label="Details">
                 <li>In development</li>
-                <li>Not yet sold</li>
+                <li>Not yet available</li>
                 <li>Premium when released</li>
               </ul>
               <a class="focus-link" href="contact.html?interest=research">Ask to hear when it ships <span aria-hidden="true">&rarr;</span></a>
@@ -1038,17 +1038,17 @@
               <tr><th scope="col">Nadirion module</th><th scope="col">Free tools with similar coverage</th><th scope="col">What Nadirion adds, and where the free tool goes further</th></tr>
             </thead>
             <tbody>
-              <tr><td><strong>Intelligence Processor</strong></td><td>CyberChef's extraction operations; the VirusTotal and AbuseIPDB websites</td><td>Extraction, lookups, and STIX export in one pass, with results sent straight to IOC Vault.</td></tr>
+              <tr><td><strong>Intelligence Processor</strong></td><td>CyberChef&rsquo;s extraction operations; the VirusTotal and AbuseIPDB websites</td><td>Extraction, lookups, and STIX export in one pass, with results sent straight to IOC Vault.</td></tr>
               <tr><td><strong>IOC Vault</strong></td><td>MISP, OpenCTI</td><td>No server to run: one AES-256-GCM-encrypted file on a share. MISP and OpenCTI do far more, including sharing between organizations.</td></tr>
               <tr><td><strong>Intelligence Feed</strong></td><td>Any RSS reader; CISA and vendor advisory pages read directly</td><td>Watchlist matching and CVE extraction in the same app as your other tools.</td></tr>
               <tr><td><strong>File Analysis</strong></td><td>Detect It Easy, ExifTool, VirusTotal hash search</td><td>The checks combined, with the reasoning shown, and nothing uploaded.</td></tr>
               <tr><td><strong>Email Analysis</strong></td><td>Message-header analyzers such as Google Admin Toolbox Messageheader</td><td>Authentication, routing, and lookalike checks together, each mapped to MITRE ATT&amp;CK, without rendering the message.</td></tr>
               <tr><td><strong>Process, Service, Scheduled Task, and Registry &amp; Persistence Analysis; Startup Manager</strong></td><td>Sysinternals Autoruns and Process Explorer (Windows); RegRipper</td><td>One scoring approach across platforms, with a reason for each flag. Autoruns covers more Windows autostart locations.</td></tr>
-              <tr><td><strong>Execution Evidence and Event Log &amp; Logon Analysis</strong></td><td>Eric Zimmerman's tools (PECmd, AmcacheParser, EvtxECmd), Hayabusa, Chainsaw</td><td>Merged, scored timelines in the same interface. The free tools cover more artifacts, and Hayabusa and Chainsaw apply large Sigma rule sets.</td></tr>
+              <tr><td><strong>Execution Evidence and Event Log &amp; Logon Analysis</strong></td><td>Eric Zimmerman&rsquo;s tools (PECmd, AmcacheParser, EvtxECmd), Hayabusa, Chainsaw</td><td>Merged, scored timelines in the same interface. The free tools cover more artifacts, and Hayabusa and Chainsaw apply large Sigma rule sets.</td></tr>
               <tr><td><strong>Browser Analysis</strong></td><td>Hindsight, NirSoft BrowsingHistoryView</td><td>Risk flags across Chromium and Firefox browsers, including Volume Shadow Copy history on Windows.</td></tr>
               <tr><td><strong>Network Connection Forensics</strong></td><td>netstat or ss; Sysinternals TCPView</td><td>Connections, listening ports, ARP, and the DNS cache in one exportable snapshot.</td></tr>
               <tr><td><strong>Malware Scan</strong></td><td>Autoruns with its VirusTotal check, Hayabusa or Chainsaw for logs, and the antivirus built into Windows (Microsoft Defender)</td><td>One sweep that correlates those sources, with remediation that can be undone. It does not replace antivirus or EDR.</td></tr>
-              <tr><td><strong>Secure Host</strong></td><td>The operating system's own firewall commands (netsh, nftables, pf); EDR network containment, where deployed</td><td>A snapshot first and a one-step restore. EDR containment is harder for an attacker on the host to undo.</td></tr>
+              <tr><td><strong>Secure Host</strong></td><td>The operating system&rsquo;s own firewall commands (netsh, nftables, pf); EDR network containment, where deployed</td><td>A snapshot first and a one-step restore. EDR containment is harder for an attacker on the host to undo.</td></tr>
               <tr><td><strong>Triage Kit USB</strong></td><td>Velociraptor offline collector, CyLR</td><td>Built from the same app, with a SHA-256 manifest and a verify step. Velociraptor collects far more and scales to many hosts.</td></tr>
               <tr><td><strong>USB ISO Burner</strong></td><td>Rufus, balenaEtcher, dd</td><td>A checksum check before writing and a read-back afterward, from the same app.</td></tr>
               <tr><td><strong>Decoder</strong></td><td>CyberChef</td><td>The same app and console as your other modules; auto-peel reports each layer it removed. CyberChef has far more operations.</td></tr>
@@ -1056,11 +1056,11 @@
               <tr><td><strong>AI Analysis</strong></td><td>c2patool and the Content Credentials Verify site, for provenance</td><td>Artifact and heuristic tiers on top of provenance. Those extra tiers are less reliable than provenance, and the score says which tier it rests on.</td></tr>
               <tr><td><strong>Persona Manager; Identity Lookup</strong></td><td>A password manager or spreadsheet; search engines used directly; Sherlock or WhatsMyName for usernames</td><td>Persona records and query building in one place. Sherlock and WhatsMyName check a username directly against hundreds of sites.</td></tr>
               <tr><td><strong>Uptime Monitor, Route Mapper, Network Mapper</strong></td><td>Uptime Kuma, mtr or WinMTR, Nmap, arp-scan</td><td>Segment-aware flags in a shared console. Nmap and Uptime Kuma do much more.</td></tr>
-              <tr><td><strong>Host Utilities</strong></td><td>WinDirStat or ncdu, dupeGuru, winget, apt, or Homebrew used directly, ffmpeg, and the operating system's own driver updates</td><td>Confirm-before-change in the same app. Otherwise these overlap heavily with free tools.</td></tr>
+              <tr><td><strong>Host Utilities</strong></td><td>WinDirStat or ncdu, dupeGuru, winget, apt, or Homebrew used directly, ffmpeg, and the operating system&rsquo;s own driver updates</td><td>Confirm-before-change in the same app. Otherwise these overlap heavily with free tools.</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="fine-print">Listed for comparison only; Nadirion is not affiliated with these projects. Check each tool's license before using it commercially.</p>
+        <p class="fine-print">Listed for comparison only; Nadirion is not affiliated with these projects. Check each tool&rsquo;s license before using it commercially.</p>
       </div>
     </section>
 

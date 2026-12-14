@@ -161,7 +161,7 @@
 
         <form class="contact-form js-send" id="contactForm" data-subject="Nadirion website" data-subject-field="interest" novalidate>
           <div class="form-row">
-            <label for="interest">I'm interested in</label>
+            <label for="interest">Inquiry topic</label>
             <select id="interest" name="interest">
               <optgroup label="Nadirion Desktop">
                 <option value="quote">Purchasing Nadirion Desktop &amp; modules, or a formal quote</option>
@@ -215,6 +215,17 @@
             <input type="text" id="organization" name="organization" autocomplete="organization" />
           </div>
 
+          <div class="form-row" data-show-when="interest:services|consulting|intelligence|forensics|negotiation|pentest|development">
+            <label for="timeframe">Timeframe</label>
+            <select id="timeframe" name="timeframe">
+              <option>Active incident: immediate assistance required</option>
+              <option>Within 30 days</option>
+              <option>Within 90 days</option>
+              <option>Planning or budgeting</option>
+              <option selected>Not yet determined</option>
+            </select>
+          </div>
+
           <div class="form-split" data-show-when="interest:quote">
             <div class="form-row">
               <label for="seats">Users <span class="optional">(optional)</span></label>
@@ -222,23 +233,23 @@
             </div>
             <div class="form-row">
               <label for="resellerId">Reseller ID <span class="optional">(optional)</span></label>
-              <input type="text" id="resellerId" name="reseller_id" placeholder="If buying through one" />
+              <input type="text" id="resellerId" name="reseller_id" placeholder="If purchasing through a reseller" />
             </div>
           </div>
 
           <div class="form-split" data-show-when="interest:verify">
             <div class="form-row">
-              <label for="verifyName">Reseller's name</label>
+              <label for="verifyName">Reseller name</label>
               <input type="text" id="verifyName" name="verify_name" required />
             </div>
             <div class="form-row">
-              <label for="verifyId">Reseller ID they gave you</label>
+              <label for="verifyId">Reseller ID provided</label>
               <input type="text" id="verifyId" name="verify_id" required />
             </div>
           </div>
 
           <div class="form-row">
-            <label for="message">How can we assist?</label>
+            <label for="message">Message</label>
             <textarea id="message" name="message" rows="5" required></textarea>
           </div>
           <button type="submit" class="btn btn-primary btn-block">Send Message</button>

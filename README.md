@@ -28,6 +28,9 @@ The site describes what the software does and where it falls short, and nothing 
 - Write in a formal, professional register: no contractions, and refer to the company as
   "Nadirion" rather than "we" or "us" where practical. Module documentation may address
   the reader as "you".
+- Use typographic punctuation in page text: curly quotes and apostrophes (`&rsquo;`,
+  `&ldquo;`, `&rdquo;`). Attribute values, scripts, and code samples keep straight
+  quotes.
 - Every module card ends with its main limitation (`Limit:`), and modules flag, score, or
   suggest rather than "detect" or "prove". AI Analysis scores are advisory; Malware Scan is
   a heuristic sweep, not antivirus.
@@ -38,7 +41,8 @@ The site describes what the software does and where it falls short, and nothing 
 
 ## Design
 
-- **Palette:** black, white, and silver only, with metallic gradients for accent text.
+- **Palette:** black, white, and silver only, with metallic gradients for accent text
+  (silver on dark sections, graphite on light ones; both come from `--metal`).
 - **Theme:** astronomy and space, including an animated starfield, a constellation
   illustration in the About section, and zenith/nadir markers that tie back to the company
   name.
@@ -96,7 +100,9 @@ pricing.html                licensing model, price list, ways to buy,
                             buying steps, FAQ
 resellers.html              reseller program: status, tracks, application form, verify
 in-development.html         new products and services in research and development
-contact.html                quotes (with the license being built), demos, everything else
+contact.html                quotes (with the license being built), demos, engagements,
+                            everything else
+404.html                    not-found page (noindex, root-absolute links, not in the sitemap)
 assets/css/styles.css       design tokens and all styling
 assets/js/catalog.js        module ids, names, categories, tiers, bundles, and prices
                             (the commercial record)
@@ -112,12 +118,23 @@ Every page lives at the repo root, so all internal links are flat filenames.
 ### Page furniture
 
 The header and footer are duplicated in each file, since the site has no build step. Edit
-`HEADER` or `FOOTER` in `tools/sync-furniture.py` and run it to update all eight pages,
-then run `tools/sync-heads.py` if a page's title or description changed. The header links
+`HEADER` or `FOOTER` in `tools/sync-furniture.py` and run it to update every page,
+then run `tools/sync-heads.py` if a page's title or description changed. `404.html` is
+served at any path, so both scripts write its links and assets as root-absolute URLs. The header links
 Nadirion Desktop, Modules, Services, Pricing, Resellers, In Development, and a Request a
 Quote button; the current page is marked with `aria-current="page"`. The footer is
 deliberately short: one row with the logo and the same seven destinations, and one row
 with the copyright and contact email.
+
+### Structured data
+
+`tools/sync-heads.py` writes each page's JSON-LD from what the page already shows, so the
+two cannot drift: the organization on every page, the website on the home page, the
+software application on `desktop.html`, a breadcrumb trail from the page's `.crumb`
+links, a `FAQPage` from any `<div class="faq">` (each `<summary>` and the paragraph after
+it), and on `services.html` one `Service` per `<article class="focus-card" id="...">`,
+using its `<h3>` and first paragraph. Re-run it after editing a question, an answer, or a
+service card.
 
 ## Selling: modules, prices, and quotes
 
@@ -176,7 +193,9 @@ The contact and reseller forms (`form.js-send`) send in one of two ways:
   reported as sent when it was not.
 
 Rows marked `data-show-when="field:value|value"` appear only while that field has one of
-those values; while hidden they are disabled, so their required fields don't block sending.
+those values; while hidden they are disabled, so their required fields do not block
+sending. The contact form uses this for the reseller fields and for the Timeframe field,
+which appears only for the service topics.
 
 Links preselect the contact form's topic with `contact.html?interest=<value>`, where the
 value is an `<option>` in `contact.html`. The service lines use `services` (general),

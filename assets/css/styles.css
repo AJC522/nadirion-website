@@ -632,7 +632,13 @@ section {
 }
 
 /* Light sections (white / silver) */
-section.light { background: var(--off-white); color: var(--silver-900); }
+section.light {
+  background: var(--off-white);
+  color: var(--silver-900);
+  /* Graphite in place of silver, so metallic text keeps its sheen and stays
+     legible on the off-white ground. */
+  --metal: linear-gradient(120deg, #050506 0%, #4a4a53 35%, #141417 52%, #5b5b65 78%, #1d1d21 100%);
+}
 section.light h2, section.light h3, section.light h4 { color: var(--black); }
 section.light p { color: var(--silver-700); }
 section.light .eyebrow { color: var(--silver-700); }
@@ -896,16 +902,34 @@ section.light .eyebrow .index { color: var(--black); border-right-color: var(--l
 /* A sector card that links somewhere (home: professional services). */
 a.sector-link { display: flex; flex-direction: column; }
 .sector-link p { margin-bottom: 22px; }
+.sector-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+.sector-top .focus-icon { margin-bottom: 0; }
 .sector-index {
   display: block;
   font-family: var(--font-mono);
   font-size: 0.7rem;
   letter-spacing: 0.14em;
   color: var(--silver-700);
-  margin-bottom: 18px;
 }
 section.light .focus-link { color: var(--black); }
 .sector-link:hover .focus-link span { transform: translateX(4px); }
+
+/* Icon tiles on light sections: dark line art on a faint tile. */
+section.light .focus-icon {
+  color: var(--black);
+  border-color: var(--line-light);
+  background: linear-gradient(180deg, rgba(5, 5, 6, 0.05), rgba(5, 5, 6, 0));
+}
+section.light .sector-link:hover .focus-icon {
+  border-color: var(--black);
+  background: linear-gradient(180deg, rgba(5, 5, 6, 0.09), rgba(5, 5, 6, 0.01));
+  box-shadow: 0 10px 24px -14px rgba(5, 5, 6, 0.55);
+}
 
 /* Service lines (services.html) are linked to by id, so clear the header. */
 .service-grid .focus-card { scroll-margin-top: 110px; }

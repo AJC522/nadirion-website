@@ -46,6 +46,99 @@
           "email": "contact@nadirion.us"
         },
         {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need Nadirion Desktop to use a module?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Modules run inside Nadirion Desktop, open from its launcher, and run by name from its console. Nadirion Desktop is $150 per user per year and includes the four Triage modules and the eight Host Utilities."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I buy just one module?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The minimum license is Nadirion Desktop alone, which already includes 12 modules. Any other module may be added for $50 per user per year, or $100 for a Premium module."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I add modules later?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Modules can be added to an existing subscription at any time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which platforms are supported?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Windows, macOS, and Linux on x86_64. Several forensic modules read Windows-only artifacts, such as registry hives, Prefetch, and event logs, and a few modules are best-effort on macOS. Each module’s entry in the catalog states its limitations."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do the modules need an internet connection?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most operate fully offline. Modules that enrich indicators or run web lookups use the customer’s own API keys for services such as VirusTotal, AbuseIPDB, Hybrid Analysis, and SerpAPI. Those services are licensed separately by their providers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does “Preview” mean?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Preview marks a module that is available for purchase but is newer, or has less real-world testing behind it, than the rest of the catalog. Preview modules are 30% off for our first 25 customers. No module is currently in Preview. Preview differs from “in development”: modules in development are not offered for sale."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there a perpetual license?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. There is no fixed rate; the price of a perpetual license is negotiated for each purchase. Request a quote listing the modules and number of users required."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I buy through a reseller?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Certified resellers offer Nadirion Desktop and every add-on module. Request the reseller’s ID and confirm it with Nadirion before payment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happened to the Threat Operations Toolset?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It has been renamed Nadirion Desktop. Its modules are the same tools, now offered as add-ons to the desktop. Users of an earlier release may contact Nadirion about transitioning to a Nadirion license."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What about modules that are still in development?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Intelligence Map and Investigation Queue are in development and not yet available for purchase. Both will be Premium modules ($100 per user per year) when released. Register interest to be notified on release."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Nadirion offer services alongside the software?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Nadirion provides cybersecurity consulting, threat intelligence, digital forensics, ransomware negotiation, penetration testing, and deployment and custom tool development. Services are scoped and quoted for each engagement and do not require a software license. See Professional Services."
+              }
+            }
+          ]
+        },
+        {
           "@type": "BreadcrumbList",
           "itemListElement": [
             {
@@ -107,7 +200,7 @@
           <h1 id="pageTitle">Published prices. <span class="metal">Pay only for the modules in use.</span></h1>
           <p class="page-lede">
             Nadirion Desktop is licensed as an annual subscription per user, in US dollars: $150
-            for Nadirion Desktop, which includes 12 modules, plus $50 for each add-on module, or
+            for the base license, which includes 12 modules, plus $50 for each add-on module or
             $100 for each Premium module. Professional services are quoted separately for each
             engagement.
           </p>
@@ -244,7 +337,7 @@
         <div class="section-head split">
           <div>
             <p class="eyebrow"><span class="index">03</span> Ways to Buy</p>
-            <h2 id="buyTitle">How to buy</h2>
+            <h2 id="buyTitle">How to <span class="metal">buy</span></h2>
           </div>
           <p class="section-lede">
             Most customers purchase directly from Nadirion. Each available purchasing route is
@@ -258,7 +351,7 @@
           </div>
           <div class="sector">
             <h3>Through a reseller</h3>
-            <p>Certified resellers offer Nadirion Desktop and every add-on module. Before payment, request the reseller's ID and <a href="resellers.html#verify">confirm it with Nadirion</a>.</p>
+            <p>Certified resellers offer Nadirion Desktop and every add-on module. Before payment, request the reseller&rsquo;s ID and <a href="resellers.html#verify">confirm it with Nadirion</a>.</p>
           </div>
           <div class="sector">
             <h3>For teams and organizations</h3>
@@ -309,7 +402,7 @@
         <div class="section-head split">
           <div>
             <p class="eyebrow"><span class="index">05</span> Questions</p>
-            <h2 id="faqTitle">Licensing FAQ</h2>
+            <h2 id="faqTitle">Licensing <span class="metal">questions</span></h2>
           </div>
           <p class="section-lede">
             Answers to common licensing questions. For anything not addressed here, <a href="contact.html?interest=quote">contact Nadirion</a>.
@@ -330,11 +423,11 @@
           </details>
           <details>
             <summary>Which platforms are supported?</summary>
-            <p>Windows, macOS, and Linux on x86_64. Several forensic modules read Windows-only artifacts, such as registry hives, Prefetch, and event logs, and a few modules are best-effort on macOS. Each module's entry in the <a href="modules.html">catalog</a> states its limitations.</p>
+            <p>Windows, macOS, and Linux on x86_64. Several forensic modules read Windows-only artifacts, such as registry hives, Prefetch, and event logs, and a few modules are best-effort on macOS. Each module&rsquo;s entry in the <a href="modules.html">catalog</a> states its limitations.</p>
           </details>
           <details>
             <summary>Do the modules need an internet connection?</summary>
-            <p>Most operate fully offline. Modules that enrich indicators or run web lookups use the customer's own API keys for services such as VirusTotal, AbuseIPDB, Hybrid Analysis, and SerpAPI. Those services are licensed separately by their providers.</p>
+            <p>Most operate fully offline. Modules that enrich indicators or run web lookups use the customer&rsquo;s own API keys for services such as VirusTotal, AbuseIPDB, Hybrid Analysis, and SerpAPI. Those services are licensed separately by their providers.</p>
           </details>
           <details>
             <summary>What does &ldquo;Preview&rdquo; mean?</summary>
@@ -346,7 +439,7 @@
           </details>
           <details>
             <summary>Can I buy through a reseller?</summary>
-            <p>Yes. Certified resellers offer Nadirion Desktop and every add-on module. Request the reseller's ID and <a href="resellers.html#verify">confirm it with Nadirion</a> before payment.</p>
+            <p>Yes. Certified resellers offer Nadirion Desktop and every add-on module. Request the reseller&rsquo;s ID and <a href="resellers.html#verify">confirm it with Nadirion</a> before payment.</p>
           </details>
           <details>
             <summary>What happened to the Threat Operations Toolset?</summary>
